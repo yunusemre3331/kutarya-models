@@ -34,5 +34,29 @@
     "repo": "bartowski/SmolLM2-360M-Instruct-GGUF", "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
     "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf", "bytes": 270590880,
     "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2"
+  },
+  {
+    "id": "granite33-2b", "name": "Granite 3.3 2B", "publisher": "IBM", "category": "Metin", "parameters": "2B",
+    "repo": "ibm-granite/granite-3.3-2b-instruct-GGUF", "revision": "7cdf86ccd1f1bb3491c9b7017b033f2e51367397",
+    "file": "granite-3.3-2b-instruct-Q4_K_M.gguf", "bytes": 1545303328, "tag": "gguf-v2",
+    "sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+  },
+  {
+    "id": "smollm2-17b", "name": "SmolLM2 1.7B", "publisher": "Hugging Face TB", "category": "Metin", "parameters": "1.7B",
+    "repo": "backpack-run/SmolLM2-1.7B-Instruct-GGUF", "revision": "ed777278034b1574c56c5e24f48b95208a171873",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf", "bytes": 1055609344, "tag": "gguf-v2",
+    "sha256": "5ac93b9ab47d7b3069282f1cef65e1534e68b2c97d1ec129288bc792fa33ec5c"
+  },
+  {
+    "id": "qwen3-17b", "name": "Qwen3 1.7B", "publisher": "Qwen", "category": "Akıl yürütme", "parameters": "1.7B",
+    "repo": "second-state/Qwen3-1.7B-GGUF", "revision": "9bcdc2d703843e5e820383fe115eb0f7ad586643",
+    "file": "Qwen3-1.7B-Q4_K_M.gguf", "bytes": 1282439264, "tag": "gguf-v2",
+    "sha256": "a7f6720f68f4a4567ebf7e3257041dd0b72077b518efe56890aec3516b59b9de"
+  },
+  {
+    "id": "qwen35-08b", "name": "Qwen3.5 0.8B", "publisher": "Qwen", "category": "Metin", "parameters": "0.8B",
+    "repo": "unsloth/Qwen3.5-0.8B-GGUF", "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+    "file": "Qwen3.5-0.8B-Q4_K_M.gguf", "bytes": 532517120, "tag": "gguf-v2",
+    "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
   }
 ]
